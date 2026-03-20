@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/dashboard/index",
+    "pages/mailbox/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "时空回响",
+    "navigationBarBackgroundColor": "#f0f6ff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f9fd"
+  },
+  "style": "v2"
+}

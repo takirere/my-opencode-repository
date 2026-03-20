@@ -1,0 +1,5 @@
+page {
+  background: #f6f9fd;
+  color: #1d2a3a;
+  font-family: "Microsoft YaHei", sans-serif;
+}

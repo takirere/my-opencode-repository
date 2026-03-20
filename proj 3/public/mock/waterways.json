@@ -1,0 +1,63 @@
+{
+  "type": "FeatureCollection",
+  "name": "jiangnan-waterways",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "主河道",
+        "channel": "primary"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [120.6353, 31.3136],
+            [120.6509, 31.3136],
+            [120.6511, 31.3188],
+            [120.6351, 31.3187],
+            [120.6353, 31.3136]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "南支水巷",
+        "channel": "branch"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [120.6402, 31.3099],
+            [120.6468, 31.3104],
+            [120.6465, 31.3131],
+            [120.6399, 31.3128],
+            [120.6402, 31.3099]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "北支水巷",
+        "channel": "branch"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [120.6414, 31.3192],
+            [120.6476, 31.3195],
+            [120.6474, 31.3218],
+            [120.6412, 31.3216],
+            [120.6414, 31.3192]
+          ]
+        ]
+      }
+    }
+  ]
+}

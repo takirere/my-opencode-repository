@@ -1,0 +1,18 @@
+<view class="container">
+  <view class="hero">
+    <view class="title">时空回响</view>
+    <view class="subtitle">每天聊一聊，记忆更清晰</view>
+    <view class="status">登录状态：{{tokenStatus}}{{roleText ? '（' + roleText + '）' : ''}}</view>
+  </view>
+
+  <button class="entry-main" loading="{{loading}}" bindtap="enterAsPatient">我是长辈：开始今日回忆</button>
+  <button class="entry-secondary" loading="{{loading}}" bindtap="enterAsCaregiver">我是家属：查看数据看板</button>
+
+  <view class="assist-actions" wx:if="{{hasToken}}">
+    <button class="entry-btn" bindtap="goMailbox">进入时光信箱</button>
+    <button class="entry-btn" bindtap="goDashboard">进入认知看板</button>
+    <button class="logout-btn" bindtap="logout">退出当前账号</button>
+  </view>
+
+  <view class="tip">温馨提示：建议长辈每天完成一次“时光信箱”对话训练。</view>
+</view>

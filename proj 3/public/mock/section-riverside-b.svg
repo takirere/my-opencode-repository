@@ -1,0 +1,22 @@
+<svg width="640" height="260" viewBox="0 0 640 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">桥头节点剖面占位图</title>
+  <desc id="desc">表现桥梁跨度、桥下水巷和两侧街巷商业界面的剖面示意。</desc>
+  <rect width="640" height="260" fill="#F5F5F5"/>
+  <rect x="0" y="208" width="640" height="52" fill="#5B89A6" opacity="0.43"/>
+  <path d="M0 223 C101 214 179 220 272 226 C357 232 467 232 640 221 L640 260 L0 260 Z" fill="#5B89A6" opacity="0.56"/>
+  <path d="M152 166 Q320 58 488 166" fill="none" stroke="#4A5A6A" stroke-width="7"/>
+  <path d="M170 166 Q320 72 470 166" fill="none" stroke="#333333" stroke-width="2" opacity="0.6"/>
+  <rect x="118" y="166" width="38" height="42" fill="#D7D9D5" stroke="#4A5A6A" stroke-width="1.5"/>
+  <rect x="484" y="166" width="38" height="42" fill="#D7D9D5" stroke="#4A5A6A" stroke-width="1.5"/>
+  <rect x="32" y="136" width="72" height="72" fill="#DEDFDB" stroke="#4A5A6A" stroke-width="1.5"/>
+  <rect x="538" y="126" width="78" height="82" fill="#DEDFDB" stroke="#4A5A6A" stroke-width="1.5"/>
+  <path d="M28 136 L68 106 L108 136" fill="#4A5A6A" opacity="0.86"/>
+  <path d="M534 126 L577 92 L620 126" fill="#4A5A6A" opacity="0.86"/>
+  <line x1="20" y1="208" x2="620" y2="208" stroke="#333333" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.5"/>
+  <line x1="74" y1="130" x2="74" y2="208" stroke="#333333" stroke-width="1" opacity="0.45"/>
+  <line x1="578" y1="121" x2="578" y2="208" stroke="#333333" stroke-width="1" opacity="0.45"/>
+  <circle cx="93" cy="180" r="5" fill="#C83C23" opacity="0.8"/>
+  <circle cx="548" cy="176" r="5" fill="#C83C23" opacity="0.8"/>
+  <text x="20" y="28" fill="#333333" font-size="14" font-family="Noto Serif SC, Source Han Serif SC, serif">剖面 B / 桥头节点与街巷集散</text>
+  <text x="20" y="50" fill="#4A5A6A" font-size="11" font-family="Noto Serif SC, Source Han Serif SC, serif">桥梁作为空间句法高整合节点，带动两岸商业聚集</text>
+</svg>

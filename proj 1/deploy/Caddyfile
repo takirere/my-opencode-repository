@@ -1,0 +1,12 @@
+hmm-demo.example.com {
+    encode gzip zstd
+
+    @api path /api/* /docs* /openapi.json
+    handle @api {
+        reverse_proxy backend:8000
+    }
+
+    handle {
+        reverse_proxy frontend:80
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "com.echoesoftime.caregiver",
+  "appName": "Echoes of Time Caregiver",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

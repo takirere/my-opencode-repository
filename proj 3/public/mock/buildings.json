@@ -1,0 +1,102 @@
+{
+  "type": "FeatureCollection",
+  "name": "jiangnan-buildings",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-001",
+        "name": "汀兰茶肆",
+        "type": "shop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6401, 31.3156]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-002",
+        "name": "河埠商号",
+        "type": "shop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6438, 31.3157]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-003",
+        "name": "榆巷民居",
+        "type": "house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6424, 31.3139]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-004",
+        "name": "石桥坊",
+        "type": "bridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6453, 31.315]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-005",
+        "name": "临水宅院",
+        "type": "house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6394, 31.3172]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-006",
+        "name": "丝行",
+        "type": "shop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6465, 31.3178]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-007",
+        "name": "青瓦桥",
+        "type": "bridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.6428, 31.3179]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "b-008",
+        "name": "后埭民居",
+        "type": "house"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.647, 31.3191]
+      }
+    }
+  ]
+}

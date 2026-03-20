@@ -1,0 +1,86 @@
+.container {
+  min-height: 100vh;
+  padding: 36rpx 28rpx;
+  background: linear-gradient(180deg, #f6fbff 0%, #eef5fb 100%);
+}
+
+.hero {
+  background: #ffffff;
+  border: 2rpx solid #dbe7f3;
+  border-radius: 20rpx;
+  padding: 28rpx;
+  margin-bottom: 28rpx;
+}
+
+.title {
+  font-size: 52rpx;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #1f3f63;
+}
+
+.subtitle {
+  color: #4a617f;
+  font-size: 30rpx;
+  margin-top: 10rpx;
+}
+
+.status {
+  margin-top: 18rpx;
+  color: #315679;
+  font-size: 28rpx;
+}
+
+.entry-main {
+  height: 100rpx;
+  line-height: 100rpx;
+  margin-bottom: 18rpx;
+  background: linear-gradient(90deg, #f39a4f, #eb7c2c);
+  color: #fff;
+  border-radius: 18rpx;
+  font-size: 38rpx;
+  font-weight: 700;
+}
+
+.entry-secondary {
+  height: 92rpx;
+  line-height: 92rpx;
+  margin-bottom: 18rpx;
+  background: #fff;
+  color: #26517c;
+  border: 2rpx solid #c6d9ed;
+  border-radius: 18rpx;
+  font-size: 32rpx;
+}
+
+.assist-actions {
+  background: #ffffff;
+  border: 2rpx solid #d8e6f2;
+  border-radius: 14rpx;
+  padding: 14rpx;
+  margin-bottom: 18rpx;
+}
+
+.entry-btn {
+  background: #fff;
+  color: #1f4f7e;
+  border: 2rpx solid #c9dcee;
+  border-radius: 14rpx;
+  margin-bottom: 12rpx;
+  font-size: 34rpx;
+}
+
+.logout-btn {
+  background: #fff8f3;
+  color: #8b4a1f;
+  border: 2rpx solid #f0c8ad;
+  border-radius: 14rpx;
+  font-size: 30rpx;
+}
+
+.tip {
+  color: #4d6582;
+  font-size: 28rpx;
+  line-height: 1.6;
+  padding: 0 8rpx;
+}

@@ -1,0 +1,54 @@
+<view class="container">
+  <view class="header">
+    <view class="title">时光信箱</view>
+    <view class="status">今日状态：{{sessionStatus}}</view>
+    <view class="time" wx:if="{{sessionStartedAt}}">开始时间：{{sessionStartedAt}}</view>
+    <view class="time" wx:if="{{sessionEndedAt}}">结束时间：{{sessionEndedAt}}</view>
+  </view>
+
+  <view wx:if="{{errorText}}" class="error">{{errorText}}</view>
+
+  <view class="card open-card" wx:if="{{!sessionId}}">
+    <view class="open-title">今天的回忆还未开始</view>
+    <view class="open-desc">点一下按钮，我们慢慢聊，想到什么都可以说。</view>
+    <button class="primary open-btn" loading="{{loading}}" bindtap="startSession">打开新信件</button>
+  </view>
+
+  <view class="chat-wrap" wx:if="{{sessionId}}">
+    <scroll-view class="chat-scroll" scroll-y="true" scroll-with-animation="true" scroll-into-view="{{scrollIntoView}}">
+      <view class="loading-row" wx:if="{{sessionLoading}}">正在加载今天的回忆...</view>
+
+      <view wx:for="{{messages}}" wx:key="id" class="msg-row {{item.role === 'USER' ? 'right' : 'left'}}">
+        <view class="bubble {{item.role === 'USER' ? 'user' : 'assistant'}}">{{item.content}}</view>
+      </view>
+
+      <view class="msg-row left" wx:if="{{sending}}">
+        <view class="bubble assistant pending">时光信使正在写信...</view>
+      </view>
+      <view id="{{anchorId}}"></view>
+    </scroll-view>
+
+    <view class="foot-hint" wx:if="{{!completed}}">您可以慢慢说，每次一句就好。</view>
+
+    <view class="input-area" wx:if="{{!completed}}">
+      <textarea
+        class="input"
+        placeholder="比如：我想起了年轻时的一次旅行"
+        value="{{inputText}}"
+        maxlength="200"
+        bindinput="onInput"
+      />
+      <button class="primary send-btn" loading="{{sending}}" bindtap="sendMessage">发送</button>
+    </view>
+
+    <button class="warn" loading="{{loading}}" disabled="{{!canComplete || completed}}" bindtap="completeSession">
+      结束今日回忆
+    </button>
+
+    <view class="done-card" wx:if="{{snapshotId}}">
+      <view>今日训练已完成，感谢您的分享。</view>
+      <view class="snapshot">记录编号：{{snapshotId}}</view>
+      <button class="light" bindtap="loadSession">查看完整记录</button>
+    </view>
+  </view>
+</view>

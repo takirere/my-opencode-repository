@@ -1,0 +1,66 @@
+<view class="container">
+  <view class="title">家属认知看板</view>
+  <view class="subtitle">查看长辈训练趋势与任务完成情况</view>
+  <button class="refresh" loading="{{loading}}" bindtap="loadAll">刷新数据</button>
+  <view wx:if="{{errorText}}" class="error">{{errorText}}</view>
+
+  <view wx:if="{{loading && !loadedOnce}}" class="skeleton-wrap">
+    <view class="skeleton kpi"></view>
+    <view class="skeleton kpi"></view>
+    <view class="skeleton block"></view>
+    <view class="skeleton block"></view>
+  </view>
+
+  <view wx:if="{{isEmpty && !loading}}" class="empty">
+    <view class="empty-title">暂无训练数据</view>
+    <view class="empty-desc">请先陪伴长辈完成一次“时光信箱”对话训练。</view>
+  </view>
+
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="kpi-grid">
+    <view class="kpi-card">
+      <view class="kpi-label">患者数</view>
+      <view class="kpi-value">{{overview.patient_count}}</view>
+    </view>
+    <view class="kpi-card">
+      <view class="kpi-label">素材数</view>
+      <view class="kpi-value">{{overview.media_count}}</view>
+    </view>
+    <view class="kpi-card">
+      <view class="kpi-label">评估记录</view>
+      <view class="kpi-value">{{overview.assessment_count}}</view>
+    </view>
+    <view class="kpi-card">
+      <view class="kpi-label">放映成功</view>
+      <view class="kpi-value">{{overview.projector_success_count}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="title small">素材类型分布</view>
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="bar-item" wx:for="{{mediaBars}}" wx:key="label">
+    <view class="bar-meta">
+      <text>{{item.label}}</text>
+      <text>{{item.value}}</text>
+    </view>
+    <view class="bar-track">
+      <view class="bar-fill" style="width: {{item.width}}%"></view>
+    </view>
+  </view>
+
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="title small">放映任务状态分布</view>
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="bar-item" wx:for="{{projectorBars}}" wx:key="label">
+    <view class="bar-meta">
+      <text>{{item.label}}</text>
+      <text>{{item.value}}</text>
+    </view>
+    <view class="bar-track">
+      <view class="bar-fill" style="width: {{item.width}}%"></view>
+    </view>
+  </view>
+
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="title small">日趋势</view>
+  <view wx:if="{{!loading && !isEmpty && !forbidden}}" class="trend-item" wx:for="{{trendPoints}}" wx:key="date">
+    <text>{{item.date}}</text>
+    <text>平均分 {{item.avg_total_score}}</text>
+    <text>会话 {{item.session_count}}</text>
+  </view>
+</view>

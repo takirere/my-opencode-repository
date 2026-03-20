@@ -1,0 +1,33 @@
+{
+  "name": "eot-admin-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:mobile": "vite --mode mobile --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview",
+    "android:build": "npm run build && npx cap sync android",
+    "cap:sync:android": "npx cap sync android",
+    "cap:open:android": "npx cap open android",
+    "cap:run:android": "npx cap run android",
+    "android:live": "npx cap run android -l --host 10.0.2.2 --port 5173 --forwardPorts 5173:5173 --forwardPorts 8000:8000"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "echarts": "^5.6.0",
+    "pinia": "^2.2.4",
+    "v-calendar": "^3.1.2",
+    "vue": "^3.5.10",
+    "vue-echarts": "^7.0.3",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/cli": "^8.2.0",
+    "@capacitor/core": "^8.2.0",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "vite": "^5.4.8"
+  }
+}

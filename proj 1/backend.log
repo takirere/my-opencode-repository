@@ -1,0 +1,10 @@
+INFO:     127.0.0.1:62598 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50737 - "POST /api/file_preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50739 - "POST /api/analyze_file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59692 - "OPTIONS /api/analyze_sequence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54496 - "OPTIONS /api/analyze_sequence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59692 - "POST /api/analyze_sequence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54496 - "POST /api/analyze_sequence HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55656 - "POST /api/file_preview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49667 - "OPTIONS /api/analyze_file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49667 - "POST /api/analyze_file HTTP/1.1" 200 OK

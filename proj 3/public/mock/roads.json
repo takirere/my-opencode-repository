@@ -1,0 +1,147 @@
+{
+  "type": "FeatureCollection",
+  "name": "jiangnan-roads",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-001",
+        "name": "东市主街",
+        "integration": 0.92
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6366, 31.315],
+          [120.6399, 31.3152],
+          [120.6431, 31.3154],
+          [120.6462, 31.3154],
+          [120.6495, 31.3156]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-002",
+        "name": "西桥街",
+        "integration": 0.78
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6368, 31.3178],
+          [120.6401, 31.3177],
+          [120.6434, 31.3178],
+          [120.6465, 31.3179],
+          [120.649, 31.3181]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-003",
+        "name": "沿河廊道",
+        "integration": 0.61
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6379, 31.3142],
+          [120.6382, 31.316],
+          [120.6383, 31.3178],
+          [120.6386, 31.3198],
+          [120.6388, 31.3212]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-004",
+        "name": "南市支巷",
+        "integration": 0.36
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6419, 31.3106],
+          [120.6419, 31.312],
+          [120.6421, 31.3134],
+          [120.6423, 31.3148]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-005",
+        "name": "北市支巷",
+        "integration": 0.41
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6449, 31.3186],
+          [120.6448, 31.3196],
+          [120.6449, 31.3206],
+          [120.645, 31.3217]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-006",
+        "name": "桥埠连接路",
+        "integration": 0.57
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6404, 31.313],
+          [120.6426, 31.3131],
+          [120.6448, 31.313],
+          [120.6472, 31.3132]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-007",
+        "name": "后街慢行路",
+        "integration": 0.24
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6469, 31.3121],
+          [120.6472, 31.3144],
+          [120.6474, 31.3162],
+          [120.6475, 31.318],
+          [120.6477, 31.3201]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r-008",
+        "name": "码头通道",
+        "integration": 0.83
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [120.6405, 31.314],
+          [120.6417, 31.3146],
+          [120.6433, 31.315],
+          [120.6453, 31.3154],
+          [120.6471, 31.316]
+        ]
+      }
+    }
+  ]
+}
